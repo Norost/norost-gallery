@@ -1,0 +1,6 @@
+![](intel_hd_graphics_1024_wraparound2.jpg)
+![](intel_hd_graphics_wavy_transcoder_p720.mp4)
+![](norost-v0.2a.jpg)
+![](v0.1-hp-elitebook-folio-1040-g2.jpg)
+![](v0.1-site.png)
+![](v0.2a-hp-elitebook-folio-1040-g2.jpg)
